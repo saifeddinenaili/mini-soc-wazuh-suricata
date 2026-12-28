@@ -128,17 +128,6 @@ These rules are intended for controlled laboratory testing.
 
 Screenshots documenting the installation, configuration, and detection tests are available in the `screenshots/` directory.
 
-Recommended evidence:
-- Wazuh Dashboard overview.
-- Connected Wazuh Agent.
-- Suricata configuration.
-- Custom detection rules.
-- ICMP detection in Suricata.
-- ICMP alert in Wazuh.
-- SSH authentication logs.
-- FIM configuration and monitoring status.
-- FIM creation, modification, and deletion alerts once verified.
-
 ## 9. Security Considerations
 
 - All tests are performed in an isolated virtual laboratory.
@@ -147,17 +136,7 @@ Recommended evidence:
 - Passwords, private keys, certificates, and enrollment tokens are excluded from the repository.
 - Configuration examples must be reviewed before deployment.
 
-## 10. Future Improvements
-
-- Complete end-to-end FIM alert validation.
-- Complete SSH authentication detection in Wazuh.
-- Improve network reconnaissance detection.
-- Develop custom Wazuh detection rules.
-- Create security dashboards and visualizations.
-- Perform incident correlation and investigation.
-- Document additional security scenarios.
-
-## 11. Author
+## 10. Author
 
 **Networks & Systems Engineering Student**
 
