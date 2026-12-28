@@ -1,0 +1,19 @@
+<!-- Example fragments for the lab endpoint. These are NOT a complete
+     ossec.conf file. Merge only after inspecting the installed file. -->
+
+<ossec_config>
+  <localfile>
+    <log_format>json</log_format>
+    <location>/var/log/suricata/eve.json</location>
+  </localfile>
+</ossec_config>
+
+<!-- Optional authentication log collection fragment.
+     Add only if not already configured and after validating the
+     configuration format supported by the installed Wazuh release. -->
+<ossec_config>
+  <localfile>
+    <log_format>syslog</log_format>
+    <location>/var/log/auth.log</location>
+  </localfile>
+</ossec_config>

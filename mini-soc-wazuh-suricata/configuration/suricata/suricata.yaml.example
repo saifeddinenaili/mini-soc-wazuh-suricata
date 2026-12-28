@@ -1,0 +1,16 @@
+# Configuration fragments only. Merge carefully into the installed
+# /etc/suricata/suricata.yaml; do not replace the full vendor configuration.
+
+vars:
+  address-groups:
+    HOME_NET: "[192.168.159.0/24]"
+    EXTERNAL_NET: "!$HOME_NET"
+
+# The lab sensor used AF_PACKET on interface ens33.
+# Confirm the actual interface name and syntax supported by your release.
+af-packet:
+  - interface: ens33
+
+# Ensure EVE JSON output is enabled in the installed configuration.
+# Preserve the existing EVE configuration and confirm it writes to:
+# /var/log/suricata/eve.json
